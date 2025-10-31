@@ -1,0 +1,12 @@
+body{
+      font-family: "Playfair Display", serif;
+      background-image: url(/images/background.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+}
+.nav-head{
+      background-image: url(/images/head.jpg);
+}
+.web-footer{
+      background-image: url(/images/footer.jpg);
+}
